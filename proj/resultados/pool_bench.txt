@@ -1,0 +1,5 @@
+SERVIDOR POOL-DE-THREADS (atraso simulado 3ms, tamanhoPool=50)
+clientesConcorrentes=1 requisicoesTotais=30 sucesso=30 falha=0 tempoTotal=0.188s vazao=159.70 req/s latenciaMedia=6.23ms
+clientesConcorrentes=10 requisicoesTotais=300 sucesso=300 falha=0 tempoTotal=0.298s vazao=1005.12 req/s latenciaMedia=9.59ms
+clientesConcorrentes=30 requisicoesTotais=900 sucesso=900 falha=0 tempoTotal=0.643s vazao=1400.44 req/s latenciaMedia=20.14ms
+clientesConcorrentes=100 requisicoesTotais=1500 sucesso=1500 falha=0 tempoTotal=1.443s vazao=1039.44 req/s latenciaMedia=58.40ms

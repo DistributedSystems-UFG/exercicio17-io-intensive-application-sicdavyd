@@ -1,0 +1,5 @@
+SERVIDOR THREAD-POR-REQUISICAO (atraso simulado 3ms por requisicao)
+clientesConcorrentes=1 requisicoesTotais=30 sucesso=30 falha=0 tempoTotal=0.191s vazao=156.90 req/s latenciaMedia=6.35ms
+clientesConcorrentes=10 requisicoesTotais=300 sucesso=300 falha=0 tempoTotal=0.367s vazao=817.38 req/s latenciaMedia=11.87ms
+clientesConcorrentes=30 requisicoesTotais=900 sucesso=900 falha=0 tempoTotal=0.817s vazao=1101.08 req/s latenciaMedia=26.49ms
+clientesConcorrentes=100 requisicoesTotais=1500 sucesso=1500 falha=0 tempoTotal=1.473s vazao=1018.64 req/s latenciaMedia=67.75ms

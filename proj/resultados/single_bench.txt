@@ -1,0 +1,5 @@
+SERVIDOR SINGLE-THREAD (atraso simulado 3ms por requisicao)
+clientesConcorrentes=1 requisicoesTotais=30 sucesso=30 falha=0 tempoTotal=0.173s vazao=173.49 req/s latenciaMedia=5.75ms
+clientesConcorrentes=10 requisicoesTotais=300 sucesso=300 falha=0 tempoTotal=1.088s vazao=275.75 req/s latenciaMedia=35.60ms
+clientesConcorrentes=30 requisicoesTotais=900 sucesso=900 falha=0 tempoTotal=3.050s vazao=295.05 req/s latenciaMedia=99.72ms
+clientesConcorrentes=100 requisicoesTotais=1500 sucesso=1500 falha=0 tempoTotal=6.392s vazao=234.68 req/s latenciaMedia=290.21ms
